@@ -1,0 +1,1 @@
+Turn the Freenove FNK0104AB touchscreen board into an all-in-one voice recorder and hardware utility. Record and play WAV audio directly from microSD, monitor sensors and battery status, and use optional GPS, RTC, and LD2420 modules. Wireless tools include Wi-Fi and BLE scanning, an SD-card hotspot, and a TLS-protected file portal.
